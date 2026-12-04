@@ -159,3 +159,8 @@ precedence where they differ.
 - Zenodo draft synchronisation is a manual step and does not publish.
 - Analysis and plotting scripts belong to the separate GeoLocatorAnalysis project, outside this
   repository.
+- Ad hoc analyses (questions about specific tags, ERA5 extractions, plots, comparisons, artifact
+  data) write their scripts and outputs directly to `../GeoLocatorAnalysis`, in a dated project
+  folder with its own README (e.g. `nightjar-temperature-2026-12/`). Never write them to `output/`
+  or `scripts/` here, even temporarily: `output/` holds only what the release pipeline writes
+  (`release-audit/`).
